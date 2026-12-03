@@ -1,0 +1,92 @@
+[
+ {
+  "query": "copper bridging two adjacent traces causing electrical short",
+  "defect_class": "short",
+  "expected_doc": "DOC-SH-001"
+ },
+ {
+  "query": "unwanted copper connecting neighbouring conductors under-etched",
+  "defect_class": "short",
+  "expected_doc": "DOC-SH-001"
+ },
+ {
+  "query": "small copper protrusion sticking out from the side of a trace",
+  "defect_class": "spur",
+  "expected_doc": "DOC-SP-001"
+ },
+ {
+  "query": "extra copper fringe reducing spacing to next conductor",
+  "defect_class": "spur",
+  "expected_doc": "DOC-SP-001"
+ },
+ {
+  "query": "isolated residual copper island left where it should have been etched away",
+  "defect_class": "spurious_copper",
+  "expected_doc": "DOC-SC-001"
+ },
+ {
+  "query": "leftover copper patch after etching in blank area",
+  "defect_class": "spurious_copper",
+  "expected_doc": "DOC-SC-001"
+ },
+ {
+  "query": "broken trace with no continuity",
+  "defect_class": "open",
+  "expected_doc": "DOC-OP-001"
+ },
+ {
+  "query": "conductor break caused by over-etching or undercut",
+  "defect_class": "open",
+  "expected_doc": "DOC-OP-001"
+ },
+ {
+  "query": "small notches along the edge of a copper trace reducing width",
+  "defect_class": "mouse_bite",
+  "expected_doc": "DOC-MB-001"
+ },
+ {
+  "query": "missing copper bites near routed board edge",
+  "defect_class": "mouse_bite",
+  "expected_doc": "DOC-MB-001"
+ },
+ {
+  "query": "broken plated hole wall or missing annular ring",
+  "defect_class": "hole_breakage",
+  "expected_doc": "DOC-HB-001"
+ },
+ {
+  "query": "cracked barrel plating in drilled hole",
+  "defect_class": "hole_breakage",
+  "expected_doc": "DOC-HB-001"
+ },
+ {
+  "query": "groove or abrasion mark on copper trace from handling",
+  "defect_class": "conductor_scratch",
+  "expected_doc": "DOC-CS-001"
+ },
+ {
+  "query": "scrape on conductor caused by rollers or stacking panels",
+  "defect_class": "conductor_scratch",
+  "expected_doc": "DOC-CS-001"
+ },
+ {
+  "query": "dust or fibre particle sitting on copper conductor",
+  "defect_class": "conductor_foreign_object",
+  "expected_doc": "DOC-CFO-001"
+ },
+ {
+  "query": "contamination residue on the surface of a trace",
+  "defect_class": "conductor_foreign_object",
+  "expected_doc": "DOC-CFO-001"
+ },
+ {
+  "query": "foreign inclusion embedded in the laminate substrate",
+  "defect_class": "base_material_foreign_object",
+  "expected_doc": "DOC-BMFO-001"
+ },
+ {
+  "query": "debris trapped in prepreg or between layers",
+  "defect_class": "base_material_foreign_object",
+  "expected_doc": "DOC-BMFO-001"
+ }
+]

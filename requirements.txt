@@ -1,0 +1,6 @@
+numpy<3
+scikit-learn
+onnxruntime
+opencv-python-headless
+flask
+gunicorn

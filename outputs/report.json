@@ -1,0 +1,293 @@
+[
+  {
+    "defect": {
+      "defect_id": "Y_000900.jpg-D01",
+      "image_id": "Y_000900.jpg",
+      "raw_class": "hole_breakage",
+      "confidence": 0.8827,
+      "bbox": [
+        94.5,
+        92.4,
+        131.5,
+        131.2
+      ],
+      "defect_class": "hole_breakage",
+      "class_label": "Hole breakage",
+      "status": "ok",
+      "note": ""
+    },
+    "status": "answered",
+    "abstain_reason": null,
+    "causes": [
+      {
+        "text": "Drill wear or incorrect drill parameters causing hole wall damage",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Poor desmear or plating leaving voids in the barrel",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Registration error between hole and land removing the annular ring",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Thermal stress during processing cracking the plated barrel",
+        "chunk_id": "DOC-HB-001#causes"
+      }
+    ],
+    "checks": [
+      {
+        "text": "Cross-section a sample hole to inspect barrel plating continuity and thickness",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Measure annular ring against the minimum requirement",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Check drill bit life count and drilling parameters",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Review desmear and electroless copper process records",
+        "chunk_id": "DOC-HB-001#checks"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Replace drill bits on a controlled hit count and verify drill parameters",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Correct drilling registration against the fabrication data",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Restore desmear and plating process control within specification",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Quarantine the lot until cross-section results are reviewed",
+        "chunk_id": "DOC-HB-001#actions"
+      }
+    ],
+    "sources": [
+      {
+        "chunk_id": "DOC-HB-001#causes",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      },
+      {
+        "chunk_id": "DOC-HB-001#checks",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      },
+      {
+        "chunk_id": "DOC-HB-001#actions",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      }
+    ]
+  },
+  {
+    "defect": {
+      "defect_id": "Y_000900.jpg-D02",
+      "image_id": "Y_000900.jpg",
+      "raw_class": "hole_breakage",
+      "confidence": 0.8618,
+      "bbox": [
+        167.3,
+        91.2,
+        205.6,
+        131.4
+      ],
+      "defect_class": "hole_breakage",
+      "class_label": "Hole breakage",
+      "status": "ok",
+      "note": ""
+    },
+    "status": "answered",
+    "abstain_reason": null,
+    "causes": [
+      {
+        "text": "Drill wear or incorrect drill parameters causing hole wall damage",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Poor desmear or plating leaving voids in the barrel",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Registration error between hole and land removing the annular ring",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Thermal stress during processing cracking the plated barrel",
+        "chunk_id": "DOC-HB-001#causes"
+      }
+    ],
+    "checks": [
+      {
+        "text": "Cross-section a sample hole to inspect barrel plating continuity and thickness",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Measure annular ring against the minimum requirement",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Check drill bit life count and drilling parameters",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Review desmear and electroless copper process records",
+        "chunk_id": "DOC-HB-001#checks"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Replace drill bits on a controlled hit count and verify drill parameters",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Correct drilling registration against the fabrication data",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Restore desmear and plating process control within specification",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Quarantine the lot until cross-section results are reviewed",
+        "chunk_id": "DOC-HB-001#actions"
+      }
+    ],
+    "sources": [
+      {
+        "chunk_id": "DOC-HB-001#causes",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      },
+      {
+        "chunk_id": "DOC-HB-001#checks",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      },
+      {
+        "chunk_id": "DOC-HB-001#actions",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      }
+    ]
+  },
+  {
+    "defect": {
+      "defect_id": "Y_000900.jpg-D03",
+      "image_id": "Y_000900.jpg",
+      "raw_class": "hole_breakage",
+      "confidence": 0.8588,
+      "bbox": [
+        21.5,
+        165.4,
+        58.2,
+        202.2
+      ],
+      "defect_class": "hole_breakage",
+      "class_label": "Hole breakage",
+      "status": "ok",
+      "note": ""
+    },
+    "status": "answered",
+    "abstain_reason": null,
+    "causes": [
+      {
+        "text": "Drill wear or incorrect drill parameters causing hole wall damage",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Poor desmear or plating leaving voids in the barrel",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Registration error between hole and land removing the annular ring",
+        "chunk_id": "DOC-HB-001#causes"
+      },
+      {
+        "text": "Thermal stress during processing cracking the plated barrel",
+        "chunk_id": "DOC-HB-001#causes"
+      }
+    ],
+    "checks": [
+      {
+        "text": "Cross-section a sample hole to inspect barrel plating continuity and thickness",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Measure annular ring against the minimum requirement",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Check drill bit life count and drilling parameters",
+        "chunk_id": "DOC-HB-001#checks"
+      },
+      {
+        "text": "Review desmear and electroless copper process records",
+        "chunk_id": "DOC-HB-001#checks"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Replace drill bits on a controlled hit count and verify drill parameters",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Correct drilling registration against the fabrication data",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Restore desmear and plating process control within specification",
+        "chunk_id": "DOC-HB-001#actions"
+      },
+      {
+        "text": "Quarantine the lot until cross-section results are reviewed",
+        "chunk_id": "DOC-HB-001#actions"
+      }
+    ],
+    "sources": [
+      {
+        "chunk_id": "DOC-HB-001#causes",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      },
+      {
+        "chunk_id": "DOC-HB-001#checks",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      },
+      {
+        "chunk_id": "DOC-HB-001#actions",
+        "doc_id": "DOC-HB-001",
+        "title": "Hole breakage",
+        "reviewed_by": "Process Engineering (example reviewer)",
+        "source": "Internal reviewed summary; authoritative criteria in IPC-A-600 and IPC-9121"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{"image_id": "pcb_0001", "detections": [
+ {"class": "MB", "confidence": 0.91, "bbox": [120, 88, 160, 120]},
+ {"class": "short", "confidence": 0.78, "bbox": [300, 210, 340, 250]},
+ {"class": "CS", "confidence": 0.66, "bbox": [50, 400, 90, 430]},
+ {"class": "OP", "confidence": 0.30, "bbox": [10, 10, 40, 40]},
+ {"class": "solder_ball", "confidence": 0.88, "bbox": [200, 200, 220, 220]},
+ {"class": "BMFO", "confidence": 0.84, "bbox": [500, 60, 540, 100]},
+ {"class": "spur", "confidence": "high", "bbox": [1, 1, 2, 2]}
+]}
